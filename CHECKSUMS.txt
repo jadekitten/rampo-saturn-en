@@ -46,28 +46,48 @@ The patches apply to those extracted .bin files (not to the .chd files and not t
   SHA-1:  23989b4a977342f61ef6efba88d51afe03ee436a
   SHA-256: b8e4666917c5a8ccb42e46e6650b21b84b1833a63190e03a9160e3cd10bcd005
 
-[Patched Disc 1 EN BIN]
+[v1.1: Patched Disc 1 EN BIN]
+  File:   Rampo_Disc1_EN.bin
+  Size:   514010784 bytes
+  SHA-256: 687676fc0fcc3f5712b670253014f6b9d487f37837d41ff1e29e17cc7b1e97d0
+
+[v1.1: Patched Disc 2 EN BIN]
+  File:   Rampo_Disc2_EN.bin
+  Size:   650090448 bytes
+  SHA-256: 9645e864a56c5081f5c2244293a6f53884b745e3ba372a688035c6625f32edaa
+
+[v1.1: Patch Disc 1]
+  File:   Rampo-EN-v1.1-Disc1.xdelta
+  Size:   206825092 bytes
+  SHA-256: e023d427e1253e1aecafb6f63625187613a4dbf4462800b83c0eb2a4c7158fca
+
+[v1.1: Patch Disc 2]
+  File:   Rampo-EN-v1.1-Disc2.xdelta
+  Size:   253605619 bytes
+  SHA-256: 6e08e59b1f98c7517b4027730a92264410f3e347e893f2e932db145c079226f6
+
+[v1.0.0: Patched Disc 1 EN BIN]
   File:   Rampo_Disc1_EN.bin
   Size:   514010784 bytes
   MD5:    663ce1c5d0ae2e9e4dbbaac03631e433
   SHA-1:  aee26427f813c4d42982d3b8fcb989d260f7cd5e
   SHA-256: 1f3e27a6b9da25017cf6e5ec7807bf66c36c8fb4d2c43c2bf8db11dcad115cc7
 
-[Patched Disc 2 EN BIN]
+[v1.0.0: Patched Disc 2 EN BIN]
   File:   Rampo_Disc2_EN.bin
   Size:   650090448 bytes
   MD5:    19ced0acc94dfca42d6a07b255d273db
   SHA-1:  06904c5577a0f55e5014a3699b62fe9b9b3ab895
   SHA-256: 80209e3f42b8400c6da4d8327bab6ae1ffda5713b5e460e1fca9030697af5244
 
-[Patch Disc 1]
+[v1.0.0: Patch Disc 1]
   File:   Rampo_Disc1_EN.xdelta
   Size:   187046609 bytes
   MD5:    52cbf2371c9aeed60b4669cb4ad6c07e
   SHA-1:  bef2c57db167a38a325a0aed8b2cffa877d5f87b
   SHA-256: ec79f177df8ac64217be8be7ba7a0e6de40c40724de97d0cae6715a83350b751
 
-[Patch Disc 2]
+[v1.0.0: Patch Disc 2]
   File:   Rampo_Disc2_EN.xdelta
   Size:   304365500 bytes
   MD5:    db2165fbc4295b3abe6d5881cbf44b89
