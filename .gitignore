@@ -1,0 +1,38 @@
+# Never commit game images or disc data
+*.bin
+*.BIN
+*.cue
+*.CUE
+*.chd
+*.CHD
+*.iso
+*.ISO
+*.img
+*.IMG
+*.mds
+*.mdf
+*.ccd
+*.sub
+*.nrg
+*.cdi
+*.gdi
+*.film
+*.FILM
+*.cpk
+*.CPK
+
+# Patches are GitHub Release assets, not git files
+*.xdelta
+*.xdelta3
+*.ips
+*.bps
+*.ups
+*.ppf
+
+# Archives and emulator output
+*.zip
+*.7z
+*.rar
+*.sav
+*.srm
+*.state

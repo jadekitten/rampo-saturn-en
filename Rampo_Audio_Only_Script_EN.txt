@@ -1,0 +1,930 @@
+Rampo (GS-9011, Sega Saturn, 1995, Japan) - English Companion Script for Audio-Only Spoken Clips
+AI translation (AI + MTL)
+
+These 584 clips (287 on Disc 1, 297 on Disc 2) are spoken dialogue or narration played as
+audio only, with no video picture to carry burned-in subtitles. They are unchanged on the
+patched discs; the original Japanese voice acting is preserved. This script gives the English
+translation of each clip so it can be read alongside the game.
+
+Clips are grouped by disc and by scene prefix (the part of the filename before the dot).
+Scene groups follow the clip numbering on the disc, and clips inside a group are listed in
+numeric order. Speech was transcribed with ReazonSpeech k2-v2 and SenseVoiceSmall and then
+translated; short interjections may be approximate.
+
+==============================================================================
+DISC 1  (287 audio-only clips, 73 scene groups)
+==============================================================================
+
+--- Scene D04 (3 clips) ---
+D04.0: It has been quite some time. Thank you for your kindness the other day. I hope you are in good health.
+D04.1: In truth, I am writing this letter at the request of Marquis Okawara, whom I now serve. I do not know all the details, but lately, around the Marquis, various bizarre incidents have been occurring. However, for the sake of appearances, he cannot go to the police and is deeply troubled. The Marquis wishes to ask you, Sensei, to solve this matter.
+D04.2: By the time this letter arrives, someone should be on their way to your home to fetch you. Sensei, I humbly ask for your help. We await you at the Marquis's mansion. — Sei
+
+--- Scene E20 (2 clips) ---
+E20.3: Sensei! This is no time to be doing that!
+E20.4: Let's hurry, Sensei!
+
+--- Scene E21 (2 clips) ---
+E21.5: What are you doing, Sensei?
+E21.6: Instead of doing that, let's get over there fast and ambush him!
+
+--- Scene E24 (1 clip) ---
+E24.7: Excuse me, I want to study, so please come back tomorrow.
+
+--- Scene E25 (1 clip) ---
+E25.8: Where are you going, Sensei?
+
+--- Scene E29 (4 clips) ---
+E29.9: What do you want me to do with a bunch of keys?
+E29.10: I'll leave dealing with him to you, Sensei. Sorry about that.
+E29.11: Sheesh, using my contraption for something like this...
+E29.12: Hmm... That's not my key.
+
+--- Scene E31 (1 clip) ---
+E31.13: I'm sorry, I'm changing right now. Please come back later.
+
+--- Scene E32 (2 clips) ---
+E32.14: Planning to peep from the attic again? No way, Sensei—this isn't one of your novels!
+E32.15: How many times do I have to tell you? There's nothing in this room, Sensei.
+
+--- Scene E33 (2 clips) ---
+E33.16: What, you giving this to me? I don't need that junk.
+E33.17: I don't know nothing about this scrap of paper.
+
+--- Scene E35 (3 clips) ---
+E35.18: I stole the key from that keyring. I'm truly... terribly sorry.
+E35.19: I got it from Mr. Todoroki. But... he doesn't know anything. It's all my fault.
+E35.20: March 27, 3 o'clock. Don't worry. Leave it to me.
+
+--- Scene E39 (2 clips) ---
+E39.21: Sensei, let's get inside first!
+E39.22: If we don't hurry, he'll get away!
+
+--- Scene E40 (2 clips) ---
+E40.23: Sensei, let's search the room first. He might still be hiding somewhere in here.
+E40.24: No, Sensei, let's check the room thoroughly first!
+
+--- Scene E45 (1 clip) ---
+E45.25: Sensei, what business could you have in an empty room?
+
+--- Scene E51 (2 clips) ---
+E51.26: Hmm, nobody's here. How careless.
+E51.27: Looks like they're still out.
+
+--- Scene E58 (1 clip) ---
+E58.28: You're welcome to take this paper with you.
+
+--- Scene ETC (26 clips) ---
+ETC.29: No.
+ETC.30: Occupied!
+ETC.31: Yes.
+ETC.32: No.
+ETC.33: However...
+ETC.34: Huh?
+ETC.35: Not at all.
+ETC.36: Really?
+ETC.37: No way!
+ETC.38: Wait—!
+ETC.39: What on earth is this?
+ETC.40: That's absurd!
+ETC.41: That can't be.
+ETC.42: Sure is taking a long time in there.
+ETC.43: What am I even doing?
+ETC.44: Whoa!
+ETC.45: Occupied!
+ETC.46: I told you, it's occupied!
+ETC.47: Ow, ow, ow!
+ETC.48: You can't do that, Sensei! You can't just unlock someone's door!
+ETC.49: Someone's in there! This isn't good!
+ETC.50: Oh, my! Should you really be opening that on your own, Sensei?
+ETC.51: Sensei, we're going around town today, right? What do you plan to do with the boarding house keys?
+ETC.52: Sensei, what are you planning to do with that?
+ETC.53: What about it?
+ETC.54: Sensei, did you even make a spare key for the restroom?
+
+--- Scene O01 (2 clips) ---
+O01.55: No good. If I can't write, I can't write.
+O01.56: I'm going to the boarding house. Today's the day to collect rent. Yokomizo, are you coming too?
+
+--- Scene P09 (3 clips) ---
+P09.57: Sensei, we haven't finished collecting the rent yet, have we?
+P09.58: Since we came all this way, let's wrap this up properly.
+P09.59: Come on, don't make that face.
+
+--- Scene S01 (1 clip) ---
+S01.60: That's Mr. Nonomura's room. Maybe he went to the restroom?
+
+--- Scene S04 (1 clip) ---
+S04.61: What are you doing? That's an empty room, isn't it?
+
+--- Scene S05 (7 clips) ---
+S05.62: What's that supposed to be?
+S05.63: Pipe down! I'm taking a nap here!
+S05.64: I hear something inside. He's pretending not to be home.
+S05.65: Mr. Todoroki! We know you're in there. Please don't put us to any trouble. Sensei is a busy man.
+S05.66: If you don't say at least that much, he won't come out.
+S05.67: Isn't that enough, Sensei?
+S05.68: Looks like he went back to sleep.
+
+--- Scene S06 (1 clip) ---
+S06.69: Looks like Mr. Nonomura is still in the restroom.
+
+--- Scene S07 (1 clip) ---
+S07.70: A woman's voice, he said...
+
+--- Scene S08 (8 clips) ---
+S08.71: No! I can't do that!
+S08.72: Why not? You're here with me like this, aren't you?
+S08.73: Huh? Sensei, isn't this supposed to be an empty room?
+S08.74: It's locked from the inside, Sensei.
+S08.75: We can't get in without unlocking it.
+S08.76: Come to think of it, there's a spare keyring in the storehouse, right? At a time like this, why don't we use it?
+S08.77: Sensei, let's use the spare key from the storehouse to open it.
+S08.78: Sensei, someone's using it for a secret tryst, aren't they?
+
+--- Scene S09 (1 clip) ---
+S09.79: These are the boarding house keys. Alright, let's go.
+
+--- Scene S10 (1 clip) ---
+S10.80: What are you messing around for, Sensei?
+
+--- Scene S11 (2 clips) ---
+S11.81: Still in the restroom? Maybe he's got a stomachache.
+S11.82: Mr. Nonomura still isn't back.
+
+--- Scene S12 (5 clips) ---
+S12.83: Strange... The key to Room 5 is missing.
+S12.84: Could someone have stolen it? What should we do?
+S12.85: Only this room's spare key is missing. How suspicious.
+S12.86: Hmm... Isn't there somewhere we can peek inside from?
+S12.87: Is there any way to climb up into the attic, Sensei?
+
+--- Scene S13 (4 clips) ---
+S13.88: Looks like the guy really did fall asleep.
+S13.89: Is something wrong with the keyring?
+S13.90: There shouldn't be any change due on the rent, though...
+S13.91: Occupied.
+
+--- Scene S14 (1 clip) ---
+S14.92: I see. So you can get up to the attic from here.
+
+--- Scene S15 (1 clip) ---
+S15.93: Whoa! This place is covered in dust!
+
+--- Scene S17 (1 clip) ---
+S17.94: Whoa! That startled me.
+
+--- Scene S19 (1 clip) ---
+S19.95: What on earth is he doing? Trying to be a model or something?
+
+--- Scene S20 (3 clips) ---
+S20.96: They're using this place for a secret rendezvous! Let's ambush them downstairs!
+S20.97: What are you saying? You mean to just let this slide? We absolutely cannot allow that, Sensei!
+S20.98: Sensei, let's get downstairs fast and catch them!
+
+--- Scene S21 (1 clip) ---
+S21.99: Let's hurry, Sensei!
+
+--- Scene S23 (6 clips) ---
+S23.100: There are no clues here.
+S23.101: There's nothing inside.
+S23.102: It's a two-sen copper coin. What's it doing in a place like this?
+S23.103: Oh? Sensei?
+S23.104: Ah, Nonomura. Sensei came to collect the rent.
+S23.105: Well, for now, let's just collect the rent.
+
+--- Scene S24 (2 clips) ---
+S24.106: By the way, Nonomura, have you ever heard any voices from the room next door?
+S24.107: You seem to be doing quite well for yourself.
+
+--- Scene S25 (3 clips) ---
+S25.108: Much obliged, Sensei.
+S25.109: March 27, 3 o'clock... I don't get it.
+S25.110: A strange man and woman are using the empty room for a tryst. Someone stole the spare key to that room from my storehouse. Did the two of them steal it? Or did one of the boarders? A trick two-sen copper coin... March 27, 3 o'clock. It seems to be some kind of appointment, but... Anyway, tomorrow I'll show the trick coin to the boarders. If I do that, I might learn something.
+
+--- Scene S29 (2 clips) ---
+S29.111: Mr. Todoroki?
+S29.112: Guess he's out.
+
+--- Scene S30 (3 clips) ---
+S30.113: Mr. Nonomura? Mr. Nonomura!
+S30.114: Mr. Nonomura isn't here.
+S30.115: Maybe he's at school.
+
+--- Scene S31 (7 clips) ---
+S31.116: We found out where the woman's voice was coming from. Someone was using Room 5 for a secret rendezvous.
+S31.117: Someone stole the key from Sensei's storehouse.
+S31.118: I don't need a bunch of keys, though.
+S31.119: Actually, this coin has a secret compartment inside.
+S31.120: This was hidden inside it. Do you know what it is?
+S31.121: Do you know something about it?
+S31.122: I see. Mr. Todoroki, huh...
+
+--- Scene S32 (1 clip) ---
+S32.123: It's locked.
+
+--- Scene S33 (26 clips) ---
+S33.124: What's wrong with the keyring?
+S33.125: I told you, I don't need that scrap of paper.
+S33.126: I don't need any keyring!
+S33.127: What kind of charm is this supposed to be?
+S33.128: What is it? What about the keyring?
+S33.129: March 27... That's tomorrow's date. What about it?
+S33.130: So the key to Room 5 was stolen from this ring, huh?
+S33.131: To think my trick coin was used for something so petty...
+S33.132: I thought you were out.
+S33.133: Huh? Sensei, why are you making such a scary face?
+S33.134: To Nonomura?
+S33.135: Does this look familiar?
+S33.136: Actually, this two-sen coin is a trick coin. I thought Mr. Todoroki, being a street vendor, might know something about it.
+S33.137: Seems kind of suspicious...
+S33.138: You see, we found this in Room 5.
+S33.139: Someone apparently stole the key from Sensei's storehouse.
+S33.140: And someone has been using Room 5 for a secret rendezvous.
+S33.141: And in that Room 5, we found this trick two-sen coin. Which means... it's only natural to think someone who knew about the coin stole the key from Sensei, right, Sensei?
+S33.142: To Nonomura?
+S33.143: Trying to talk your way out of it?
+S33.144: No, it wasn't Nonomura.
+S33.145: Aha, this guy... He definitely knows something.
+S33.146: Then what do you know?
+S33.147: That's what we're trying to find out.
+S33.148: I see. He did pay three months' rent in advance, after all.
+S33.149: We've got to corner Nonomura and get the truth out of him.
+
+--- Scene S34 (1 clip) ---
+S34.150: We're sneaking in? Well, given the circumstances, I guess it's fine.
+
+--- Scene S35 (27 clips) ---
+S35.151: What on earth is this?
+S35.152: That's the boarding house spare keyring, right? What about it?
+S35.153: Yes, I definitely got this from Mr. Todoroki.
+S35.154: I don't know anything about this slip of paper.
+S35.155: I stole that key and rented Room 5 to Sengoku. I'm so sorry, Sensei. Please forgive me!
+S35.156: I stole the key to Room 5 from that keyring.
+S35.157: Please, Sensei!
+S35.158: Please lend me the key to Room 5, Sensei.
+S35.159: Hmm... Still, Sensei, I think an ambush is a great idea.
+S35.160: Why are you being so stubborn, Sensei? You forgave Nonomura, didn't you? So...
+S35.161: It's the key to Room 5!
+S35.162: Just as I thought!
+S35.163: Who's there?! What are you doing?!
+S35.164: This belongs to you, doesn't it?
+S35.165: Huh? What is that?
+S35.166: Don't play dumb! Mr. Todoroki told us he gave it to you!
+S35.167: Huh? What is that? It's not mine.
+S35.168: You took money to rent out the room and let someone use it for a tryst, didn't you?
+S35.169: No use denying it now! This is the Room 5 key from your desk. You stole it from Sensei's storehouse, didn't you?
+S35.170: Who were those two?
+S35.171: Inside that two-sen coin, Sengoku would leave a slip of paper with the next date and time written on it. That was our arrangement.
+S35.172: I would make sure to be in my room at the time written on it, take money from Sengoku, and unlock the door for them.
+S35.173: Make sure this is the last time.
+S35.174: You're way too soft, Sensei. Still, what should we do? We can't just leave that couple alone. If we could catch them in the act, that'd settle it...
+S35.175: I see. So you're saying we should lie in wait for them.
+S35.176: That's a brilliant idea, Sensei!
+S35.177: Well then, Sensei, shall we head back?
+
+--- Scene S36 (1 clip) ---
+S36.178: The mystery is completely solved. Nonomura stole the Room 5 key from my storehouse and rented the room out behind my back for a tryst. The two-sen coin was used to tell Nonomura the date of the next tryst. All that's left is tomorrow— catching the two of them in the act. That should finally settle the matter of the woman's voice in the boarding house.
+
+--- Scene S38 (3 clips) ---
+S38.179: Sensei! He's here!
+S38.180: Only Sengoku has arrived so far, but I'm sure the woman will be along soon.
+S38.181: Ah, Yokomizo—right on time.
+
+--- Scene S39 (1 clip) ---
+S39.182: Did Nonomura lie to us?
+
+--- Scene S40 (2 clips) ---
+S40.183: Ah—! Huh?!
+S40.184: P-Police! Call the police!
+
+--- Scene S41 (6 clips) ---
+S41.185: Thank you for your trouble.
+S41.186: Um...
+S41.187: The dead man was the owner of Tsurukamedo Pharmacy, a man named Kakutaro Shindo. Still... why in a place like this?
+S41.188: Wait—this woman is the one from the tryst...
+S41.189: Still, we don't have a shred of evidence.
+S41.190: This ring... Something seems to be engraved on the inside. It's French. Yokomizo, can you read French?
+
+--- Scene S43 (5 clips) ---
+S43.191: All because I gave that thing to that bastard Nonomura...
+S43.192: When I saw that, I figured it was just a secret affair. Never thought it'd turn into something like this.
+S43.193: Does this ring look familiar?
+S43.194: There's no way I can read that!
+S43.195: There's something engraved in French on the inside. Can you read it?
+
+--- Scene S44 (7 clips) ---
+S44.196: I'm so sorry. If only I hadn't done something like this...
+S44.197: Sengoku?! He'd never commit a crime like this... I can't believe it.
+S44.198: Wait, Sensei, a jeweler is actually a good lead!
+S44.199: No, I don't know.
+S44.200: I don't know anything myself, but if you show it to the jeweler in town, you might get a lead.
+S44.201: We found it in Room 5. Could it belong to that Sengoku fellow?
+S44.202: Haha, I see.
+
+--- Scene S45 (4 clips) ---
+S45.203: The key was stolen from that ring, right? How terrifying!
+S45.204: Still, doesn't that make Mr. Todoroki seem suspicious?
+S45.205: Could that be connected to the case? Oh, how dreadful!
+S45.206: What an expensive-looking ring. I wonder who wore it?
+
+--- Scene S46 (1 clip) ---
+S46.207: A man was murdered inside the long chest in Room 5. He was the husband of Osei, the woman from the tryst. And left behind in Room 5 was a ring engraved in French. Was it Osei who killed her husband, or was it Sengoku? Tomorrow, I'll ask around town. I'm sure we'll turn up something.
+
+--- Scene S49 (6 clips) ---
+S49.208: What's that supposed to mean?
+S49.209: Hey, hey, handing me just money won't do much good.
+S49.210: March 27... Isn't that yesterday's date?
+S49.211: Huh? What about that ring?
+S49.212: Um, I'd like to ask about Osei from Tsurukamedo.
+S49.213: No, no, not at all.
+
+--- Scene S50 (13 clips) ---
+S50.214: Sensei, let's ask about Osei!
+S50.215: Huh? Was I wrong?
+S50.216: I don't know anything about a keyring like that.
+S50.217: Hah! What's this, a street-stall trick toy? You can't pass fake money off on me!
+S50.218: I can't sell you anything for a toy like that.
+S50.219: What's this scrap of paper?
+S50.220: Heh, I get it.
+S50.221: What? I told you I don't know!
+S50.222: Sensei, let's ask this lady about Osei too!
+S50.223: I understand. Thank you very much.
+S50.224: Sensei, if Osei was minding the shop yesterday, doesn't that mean she has an alibi?
+S50.225: So Osei isn't the culprit...?
+S50.226: Oh, no.
+
+--- Scene S51 (7 clips) ---
+S51.227: We do not deal in keyrings like this at our shop.
+S51.228: Aha, this is a novelty trick piece, isn't it?
+S51.229: March 27, 3 o'clock... Well now, what could that be about?
+S51.230: This is undoubtedly an item we handled at our shop.
+S51.231: A man? So it was a man who bought this ring!
+S51.232: The paper with the French written on it— do you still have it?
+S51.233: Thank you very much.
+
+--- Scene S52 (3 clips) ---
+S52.234: Nonomura can be pretty pushy, huh?
+S52.235: We found out what the French on the ring means.
+S52.236: He might have run away.
+
+--- Scene S53 (8 clips) ---
+S53.237: Looks like Mr. Todoroki is still asleep.
+S53.238: Hmm, no luck here.
+S53.239: I'm sorry, I'm changing right now. I have a date with him today!
+S53.240: Oh, no, I'm sorry—please wait just a little longer!
+S53.241: Yes, I'm sorry. Could you come back later?
+S53.242: Sensei, Fukuoka is a man, right?
+S53.243: Sensei, this is no time to be wasting steps!
+S53.244: Planning to climb into the attic again, Sensei? No way, absolutely not!
+
+--- Scene S55 (1 clip) ---
+S55.245: No! I have a husband!
+
+--- Scene S56 (6 clips) ---
+S56.246: No, I'd like to hold on to that ring from earlier.
+S56.247: Does that novelty piece belong to him as well? If so, I can hold on to it together with the ring.
+S56.248: Yes, understood. I will keep it safe for you.
+S56.249: This paper... What might it be?
+S56.250: I will certainly keep it safe for you.
+S56.251: Oh, no, I don't need the paper.
+
+--- Scene S57 (1 clip) ---
+S57.252: No, no luck.
+
+--- Scene S58 (6 clips) ---
+S58.253: What now? I'm right in the middle of prepping for the festival—come back later!
+S58.254: Shut up! I told you I'm busy!
+S58.255: Let's leave him alone, Sensei.
+S58.256: Oh, looks like Fukuoka already went out.
+S58.257: Oh, he's not here.
+S58.258: Looks like Nonomura already went out.
+
+--- Scene S59 (5 clips) ---
+S59.259: Now then, what should we do?
+S59.260: Could he come back to steal the ring?
+S59.261: Sengoku must be convinced that I have the ring, after all.
+S59.262: I see.
+S59.263: Sengoku is almost certainly the one who killed Osei's husband. That ring tells the whole story. Setting a trap for Sengoku is all well and good, but Sengoku might even try to kill me too. Will this trap bring good fortune, or disaster?
+
+--- Scene S61 (2 clips) ---
+S61.264: Ah!
+S61.265: Hold it right there!
+
+--- Scene S62 (1 clip) ---
+S62.266: Room 3!
+
+--- Scene S64 (1 clip) ---
+S64.267: I see! The attic!
+
+--- Scene S65 (2 clips) ---
+S65.268: You little—!
+S65.269: Whoa!
+
+--- Scene S66 (8 clips) ---
+S66.270: Wait!
+S66.271: Osei! Why are you here?
+S66.272: My husband was sickly for a long time, and we were husband and wife in name only. Perhaps because of that, he constantly suspected me of infidelity, and at times even beat and kicked me.
+S66.273: It was then that I met Sengoku. I think a moment of madness simply overcame me. "If he's going to suspect me anyway, I might as well do it." I can't say I didn't feel that way. And so my affair with Sengoku just dragged on and on...
+S66.274: And when he tried to confront Sengoku, I believe Sengoku killed him instead.
+S66.275: When I learned my husband had been murdered, I didn't know what to do. Because he died in this room, I knew for certain Sengoku had killed him.
+S66.276: Eventually, my husband found out. And on that day, I did have an appointment to meet Sengoku. But I never came here. My husband ordered me to mind the shop. Most likely, he followed Sengoku here.
+S66.277: You are no murderer.
+
+--- Scene S68 (1 clip) ---
+S68.278: Thank you so much for your kindness the other day. Your compassion in not going to the police moved me to tears. Just as I told you, I have closed the shop. I was at a loss for what to do next, but I have found service at Marquis Okawara's estate in Izu. I doubt we shall ever meet again, Sensei, but I will never forget your kindness. From now on, I will live out my days praying for my late husband. I will cheer for your continued success from afar. — Sei
+
+--- Scene SC1 (2 clips) ---
+SC1.279: Hello, Sensei.
+SC1.280: Sensei, you promised back then that you'd come visit again, didn't you? Maiko has been waiting for you this whole time! Let's play a game together with Maiko again!
+
+--- Scene SC1A (1 clip) ---
+SC1A.281: How are you, Sensei? Mother Shizuko and I are getting along wonderfully now. If you'd like, won't you come visit us? Don't worry— I won't play any more games with you. Because you don't seem very good at games, Sensei!
+
+--- Scene SC1B (5 clips) ---
+SC1B.282: Sensei? Sensei! Ah... Yokomizo...
+SC1B.283: I dozed off... A dream? Was it all a dream?
+SC1B.284: A new manuscript?
+SC1B.285: Did I... write this?
+SC1B.286: Maiko Okawara... Then it really was...
+
+==============================================================================
+DISC 2  (297 audio-only clips, 89 scene groups)
+==============================================================================
+
+--- Scene E06V (1 clip) ---
+E06V.0: It isn't mine.
+
+--- Scene E08V (2 clips) ---
+E08V.1: I'm sorry, Sensei. Maiko has to go to sleep now. See you tomorrow?
+E08V.2: See you tomorrow, Sensei. Good night.
+
+--- Scene E16V (1 clip) ---
+E16V.3: I'm sorry, Sensei. Please let me rest for tonight.
+
+--- Scene E24V (2 clips) ---
+E24V.4: I'm sorry, please let me rest a little.
+E24V.5: I'm terribly sorry. Could this wait until later?
+
+--- Scene E25V (1 clip) ---
+E25V.6: I'm sorry, please wait a moment.
+
+--- Scene E34V (2 clips) ---
+E34V.7: Maiko has to go to sleep now. See you tomorrow!
+E34V.8: It's bedtime. Good night.
+
+--- Scene E40V (1 clip) ---
+E40V.9: I'm sorry, I have a bit of a headache.
+
+--- Scene E44V (2 clips) ---
+E44V.10: Wait a moment, will you?
+E44V.11: My hands are tied right now. Sorry, but make it later.
+
+--- Scene E46V (4 clips) ---
+E46V.12: What a strange poem. I wonder what "the little box of sound" could mean?
+E46V.13: Truly, how cruel...
+E46V.14: I have no idea what this means.
+E46V.15: What is this?
+
+--- Scene E66V (3 clips) ---
+E66V.16: Is this a photograph of Madam?
+E66V.17: I know nothing about her mother.
+E66V.18: No, that is the Marquis's mother.
+
+--- Scene E72V (2 clips) ---
+E72V.19: I'm in the middle of cleaning up. Don't come in.
+E72V.20: Leave Maiko alone! Please!
+
+--- Scene E76V (1 clip) ---
+E76V.21: That is the stomach medicine the Marquis used to take.
+
+--- Scene E78V (1 clip) ---
+E78V.22: Good night, Sensei.
+
+--- Scene E85V (1 clip) ---
+E85V.23: Miss Maiko went to the hospital with Madam.
+
+--- Scene E96V (1 clip) ---
+E96V.24: I'm sorry, please leave her be a little longer.
+
+--- Scene ETC2V (11 clips) ---
+ETC2V.25: Ah.
+ETC2V.26: Ah.
+ETC2V.27: Huh?
+ETC2V.28: Not at all.
+ETC2V.29: Really?
+ETC2V.30: No way!
+ETC2V.31: Wait—!
+ETC2V.32: What on earth is this?
+ETC2V.33: That's absurd!
+ETC2V.34: That can't be.
+ETC2V.35: What am I even doing?
+
+--- Scene S06V (8 clips) ---
+S06V.36: Only that something has been troubling you.
+S06V.37: And what sort of things?
+S06V.38: Perhaps so.
+S06V.39: This is...?
+S06V.40: Ah, I understand.
+S06V.41: I understand.
+S06V.42: Do you mind if I inspect the room?
+S06V.43: No, I don't even know what I'm looking for yet.
+
+--- Scene S08V (2 clips) ---
+S08V.44: I'm studying right now. Come back later, okay?
+S08V.45: I'm sorry, I'm busy!
+
+--- Scene S10V (3 clips) ---
+S10V.46: What the heck is this? I can't cook something like this!
+S10V.47: That's a fine brooch.
+S10V.48: I can't cook something like this!
+
+--- Scene S11V (5 clips) ---
+S11V.49: No, it isn't mine.
+S11V.50: It isn't mine.
+S11V.51: My, what terribly dirty work gloves.
+S11V.52: Aren't those Mr. Kanno's?
+S11V.53: Does this look familiar to you?
+
+--- Scene S12V (1 clip) ---
+S12V.54: Does this look familiar to you?
+
+--- Scene S13V (2 clips) ---
+S13V.55: Apparently it was left in Shizuko's room.
+S13V.56: Yes, this was Shizuko's— apparently it was left in her room.
+
+--- Scene S14V (4 clips) ---
+S14V.57: You're Mr. Edogawa Rampo, right?
+S14V.58: Sensei, that's my mother's brooch!
+S14V.59: Apparently it was in Shizuko's room. Did you have this, Maiko?
+S14V.60: This originally belonged to your mother, after all. Sure, I'll give it to you, Maiko.
+
+--- Scene S15V (2 clips) ---
+S15V.61: That's mine.
+S15V.62: Mr. Kanno, I'd like a word with you. Maiko said she saw you in Shizuko's—
+
+--- Scene S16V (2 clips) ---
+S16V.63: That brooch... It seems to have belonged to Maiko's mother.
+S16V.64: It isn't mine.
+
+--- Scene S18V (2 clips) ---
+S18V.65: Did the Marquis summon me merely because Shizuko feels she's being watched? No... Considering the second wife's brooch was left in her room, the Marquis may see a connection between his two previous wives' disappearances and the current incidents. Even so, where has the Marquis gone? Until I meet and speak with him, I can't fathom his true intentions.
+S18V.66: No... Just my imagination?
+
+--- Scene S20V (1 clip) ---
+S20V.67: We won't know until we look into it.
+
+--- Scene S21V (3 clips) ---
+S21V.68: Did you hear any noises last night?
+S21V.69: That's what I'm investigating.
+S21V.70: Well, it's hard to say.
+
+--- Scene S22V (5 clips) ---
+S22V.71: Huh?
+S22V.72: I didn't do anything like that.
+S22V.73: I don't know anything about it.
+S22V.74: W-Wait, wait a second! Did something go missing from the kitchen?
+S22V.75: Never mind that. More importantly...
+
+--- Scene S23V (1 clip) ---
+S23V.76: Hey, you—
+
+--- Scene S24V (3 clips) ---
+S24V.77: What is this?
+S24V.78: Please try not to worry so much. Just get some rest.
+S24V.79: That's not true at all.
+
+--- Scene S25V (1 clip) ---
+S25V.80: What kind of game?
+
+--- Scene S27V (13 clips) ---
+S27V.81: Does this look familiar to you?
+S27V.82: I went into the Marquis's room. On his desk...
+S27V.83: Well, perhaps so.
+S27V.84: Where on earth was this?
+S27V.85: No, not that— look at the next page.
+S27V.86: Um, it's just a harmless prank. I don't think it has anything to do with this case.
+S27V.87: No. Is it some kind of poem?
+S27V.88: It doesn't look familiar to me.
+S27V.89: How could...
+S27V.90: Who would do such a thing?!
+S27V.91: It was in the Marquis's room, right alongside the photo album, almost begging to be found. Do you know what it is?
+S27V.92: That is...
+S27V.93: I have no idea what it means.
+
+--- Scene S29V (6 clips) ---
+S29V.94: My... Who would do such a thing?
+S29V.95: I don't know anything about it.
+S29V.96: Is it some kind of poem? I have no idea what it means, though.
+S29V.97: What an interesting poem.
+S29V.98: Oh? Is that one of Miss Maiko's puzzles? She must have given you a riddle, Sensei. Am I wrong?
+S29V.99: Did Maiko have this paper?
+
+--- Scene S30V (6 clips) ---
+S30V.100: What's this?
+S30V.102: Hmm... Ah, no good, no good. That's some kind of poem, right? Way over my head.
+S30V.103: I've got no use for poetry.
+S30V.104: This was in the Marquis's room, so you don't know about it, huh?
+S30V.105: What the heck is that? Trying to give me a riddle or something?
+S30V.106: If it was in the Marquis's room, doesn't it belong to the Marquis?
+
+--- Scene S31V (6 clips) ---
+S31V.107: Oh dear, oh dear...
+S31V.108: How awful!
+S31V.109: I have no idea what that means.
+S31V.110: Oh, what's this? I don't understand it at all.
+S31V.111: I don't know... What could this be?
+S31V.112: I wonder what it means?
+
+--- Scene S32V (4 clips) ---
+S32V.113: No clue.
+S32V.114: Don't know.
+S32V.115: That's enough, alright?
+S32V.116: There are several things I want to ask you. Someone saw you coming out of Shizuko's room. What on earth were you doing in there?
+
+--- Scene S33V (1 clip) ---
+S33V.117: This handwriting... It's Miss Maiko's. I'm terribly sorry, Sensei. Where on earth did she learn word games like this?
+
+--- Scene S34V (9 clips) ---
+S34V.118: You found it already? No fair!
+S34V.119: How awful! Doing something like this to Mother Shizuko's photo!
+S34V.120: This? Maiko came up with it! Pretty amazing, right?
+S34V.121: I won't steal your notebook again. I'm sorry.
+S34V.122: There are lots of characters I haven't learned yet. I don't really understand it.
+S34V.123: Trying to challenge Maiko, huh?
+S34V.124: It was in the Marquis's— in your father's room.
+S34V.125: No, that's not it.
+S34V.126: No, I...
+
+--- Scene S36V (2 clips) ---
+S36V.127: The Marquis still hasn't returned. Yet why was I able to enter his room today when I couldn't yesterday? What could it mean? And... that slashed photograph of Shizuko, the mysterious poem-like text and cipher... Did whoever has been sneaking into this mansion leave them there for me to find? But why? The mystery only deepens.
+S36V.128: Shall I go take a look?
+
+--- Scene S37V (1 clip) ---
+S37V.129: So someone really is sneaking in here...
+
+--- Scene S40V (2 clips) ---
+S40V.130: Not particularly at the moment.
+S40V.131: Not at all. Please don't worry about it.
+
+--- Scene S41V (1 clip) ---
+S41V.132: Stomach medicine?
+
+--- Scene S42V (1 clip) ---
+S42V.133: Maiko's still sleepy... Let me sleep a little longer...
+
+--- Scene S44V (1 clip) ---
+S44V.134: Strange things just keep happening. Could this be connected somehow?
+
+--- Scene S46V (8 clips) ---
+S46V.135: What kind of key is this? I have no idea.
+S46V.136: Water?
+S46V.137: More water?
+S46V.138: Water? It's still full.
+S46V.139: This is the mansion's water pitcher, though...
+S46V.140: Yes, please.
+S46V.141: Excuse me.
+S46V.142: Please fill this with water.
+
+--- Scene S52V (1 clip) ---
+S52V.143: Ah...
+
+--- Scene S54V (8 clips) ---
+S54V.144: No.
+S54V.145: Indeed. It won't be too late to call them after we look into what happened.
+S54V.146: What about this wind-up key?
+S54V.147: I don't know what's what anymore.
+S54V.148: Who on earth would do this?
+S54V.149: Who could have been doing such things?
+S54V.150: That's the mansion's water pitcher. What about it?
+S54V.151: That room where the Marquis died— what is the meaning of it?
+
+--- Scene S55V (5 clips) ---
+S55V.152: Oh, wait—!
+S55V.153: Miss Maiko, let's get some rest, okay?
+S55V.154: This? He bought it for my fifth birthday. It's my greatest treasure.
+S55V.155: I promise. But you should keep that, Maiko. It's something precious your father gave you, isn't it? Come on, Osei is waiting for you. Good night.
+S55V.156: No, however...
+
+--- Scene S56V (2 clips) ---
+S56V.157: I'm cleaning up. You can't come in right now.
+S56V.158: Come back later.
+
+--- Scene S59V (5 clips) ---
+S59V.159: Why on earth was something like this here?
+S59V.160: Who on earth would do this?
+S59V.161: I have no idea what any of this means.
+S59V.162: So this water was the key to the mechanism.
+S59V.163: I had no idea there was a mechanism like that in the Marquis's room.
+
+--- Scene S62V (2 clips) ---
+S62V.164: That's not true at all.
+S62V.165: What is it?
+
+--- Scene S64V (1 clip) ---
+S64V.166: If what Maiko says is true, and the Marquis was playing some sort of game with me, I can't believe he committed suicide. Then... if it was murder, who did it? Is it the work of whoever has been spying on Shizuko's room? What was the motive? And what was this "game" the Marquis claimed to be playing with me? Everything remains shrouded in mystery.
+
+--- Scene S67V (9 clips) ---
+S67V.167: Sorry, my hands are full right now.
+S67V.168: Man, this is awful.
+S67V.169: Haven't got a clue.
+S67V.170: Don't know who dropped it, but nothing but weird stuff keeps happening.
+S67V.171: Never seen a key like that before.
+S67V.172: Oh, that's the Marquis's mother, right? No, I didn't know her—she'd already passed away before I came here.
+S67V.173: I don't know anything about his mother.
+S67V.174: Isn't that enough, Sensei?
+S67V.175: Showing me that won't help—I don't know.
+
+--- Scene S68V (1 clip) ---
+S68V.176: I'm sorry, Maiko doesn't want to see anyone right now.
+
+--- Scene S69V (2 clips) ---
+S69V.177: I can't say anything until I investigate. So I need any information I can get.
+S69V.178: Hey, you— do you think the Marquis killed himself?
+
+--- Scene S70V (1 clip) ---
+S70V.179: Take a look through that hole.
+
+--- Scene S72V (8 clips) ---
+S72V.180: What is this room where the Marquis died?
+S72V.181: That's the Marquis's mother.
+S72V.182: I knew. He even let me watch when he was doing things like this to Madam. I don't know anything about her photo being slashed, though.
+S72V.183: The Marquis and Madam often did things like this.
+S72V.184: I've never used it myself.
+S72V.185: I don't know any of the details.
+S72V.186: Maiko saw you coming out of Shizuko's room. Was that the Marquis's doing too?
+S72V.187: Come on, that's enough.
+
+--- Scene S73V (12 clips) ---
+S73V.188: Back then, I told you it was just a harmless prank. It was nothing of the sort. Nearly every night, he did this to me...
+S73V.189: When did you find out about that room?
+S73V.190: Where is the poison?
+S73V.191: Where is the poison?
+S73V.192: Where?
+S73V.193: How did you make him drink it?
+S73V.194: That is Okawara's mother. I'm told she passed away when Okawara was a child, so I don't know the details...
+S73V.195: I don't know about that.
+S73V.196: I simply... couldn't bear it anymore.
+S73V.197: I have no idea what that means...
+S73V.198: I found out about that room that very night.
+S73V.199: It's a photograph of Okawara's mother.
+
+--- Scene S74V (2 clips) ---
+S74V.200: Not right now. Make it later.
+S74V.201: Poison! In the same kind of bottle as his medicine— there's poison?!
+
+--- Scene S75V (1 clip) ---
+S75V.202: Please let me rest a little. I beg you.
+
+--- Scene S76V (3 clips) ---
+S76V.203: This photograph— is it Madam?
+S76V.204: No, it's the Marquis's mother.
+S76V.205: Does this bottle look familiar?
+
+--- Scene S78V (10 clips) ---
+S78V.206: Sensei! Barging into a lady's room uninvited is so rude!
+S78V.207: No, it was sitting on the desk.
+S78V.208: With that photo, Father always told Maiko to grow up into a lovely lady like Grandmother.
+S78V.209: If only Maiko had told you properly, Sensei, Father would...
+S78V.210: I'm sorry, Sensei.
+S78V.211: Who could have done something so awful?
+S78V.212: That's Grandmother's photo. She was a wonderful person.
+S78V.213: That's Father's medicine. Maiko brought it to Father every night!
+S78V.214: Even the night your father died?
+S78V.215: What's wrong, Sensei?
+
+--- Scene S79V (1 clip) ---
+S79V.216: No mistake— this is medicine!
+
+--- Scene S80V (1 clip) ---
+S80V.217: I'm turning in for the night. I'm sorry, please wait until tomorrow.
+
+--- Scene S81V (4 clips) ---
+S81V.218: No way—could this be poison?!
+S81V.219: Sensei, could there be another medicine bottle?
+S81V.220: Won't you please show it to me?
+S81V.221: It was on the desk in the room where the Marquis died, just like the medicine sitting in his ordinary room.
+
+--- Scene S82V (1 clip) ---
+S82V.222: Two identically built rooms... Medicine and poison placed in the exact same spot... Did Maiko unknowingly mistake the poison for medicine and give it to the Marquis? And Shizuko realized it from Maiko's earring found in the Marquis's room, so she is trying to protect Maiko... That seems the most natural explanation. This was a tragic accident...
+
+--- Scene S84V (2 clips) ---
+S84V.223: Osei, you knew Maiko brought the Marquis his medicine every night, didn't you?
+S84V.224: Perhaps so.
+
+--- Scene S85V (2 clips) ---
+S85V.225: Madam and Miss Maiko went to the hospital early this morning with the Marquis's body.
+S85V.226: It seems they haven't returned yet.
+
+--- Scene S86V (11 clips) ---
+S86V.227: Yeah, that's the Marquis's medicine, right? The Marquis had a weak stomach, see, so I was always careful with his meals. Not that it mattered in the end...
+S86V.228: That's the Marquis's stomach medicine, right?
+S86V.229: Showing me that won't help—I don't know.
+S86V.230: Don't know who did it, but that's a terrible thing to do.
+S86V.231: I have no idea what that means.
+S86V.232: Who on earth went and dropped this?
+S86V.233: Don't know anything about that key.
+S86V.234: Huh? Why are there two bottles of medicine?
+S86V.235: Why are there two bottles of medicine?
+S86V.236: Never seen anything like this before.
+S86V.237: Oh, that's the Marquis's mother, right? No, I didn't know her. She'd already passed away before I came here.
+
+--- Scene S87V (12 clips) ---
+S87V.238: Oh, that's the Marquis's medicine, isn't it?
+S87V.239: Yes, that's the Marquis's stomach medicine.
+S87V.240: Looks like some kind of poem.
+S87V.241: Oh no, how creepy!
+S87V.242: There's no way I could understand that.
+S87V.243: Does this have something to do with it?
+S87V.244: I've never seen a key like that.
+S87V.245: What's this? There's another bottle of medicine?
+S87V.246: Were there really two bottles of medicine?
+S87V.247: No, I've never seen a film like this before.
+S87V.248: Oh, is that the Marquis's mother? No matter how many times you see her, she's so lovely. I never met her myself, but my mother did, and she used to tell me all about her.
+S87V.249: Oh? Your mother worked at this mansion too, Ofumi?
+
+--- Scene S89V (2 clips) ---
+S89V.250: Amazing... The Marquis truly loved his mother, didn't he?
+S89V.251: That's Miss Maiko's mother's name! So the Marquis kept film he shot of his previous wife in a place like this...
+
+--- Scene S92V (2 clips) ---
+S92V.252: This... must be one of the Marquis's pranks, right?
+S92V.253: No way...
+
+--- Scene S93V (2 clips) ---
+S93V.254: Sensei!
+S93V.255: Sensei, where are you going? Never mind that, hurry!
+
+--- Scene S94V (10 clips) ---
+S94V.256: Indeed. Since the Marquis has already passed away...
+S94V.257: Shizuko, you're protecting Maiko, aren't you?
+S94V.258: Identical bottles containing medicine and poison... Placed in the exact same spot in two identical rooms.
+S94V.259: Maiko, not knowing the rooms had been switched, gave the Marquis poison thinking it was his medicine.
+S94V.260: And you, realizing Maiko's mistake from the earring she dropped, hid it from me and insisted you were the killer.
+S94V.261: I saw you returning the earring to Maiko's room.
+S94V.262: Maiko is completely innocent. However, the Marquis is another matter. Murdering two wives and sealing them inside a wall— that is unforgivable.
+S94V.263: I understand. I shall forget everything. Marquis Okawara drank poison of his own accord and took his own life. That is how this incident will be remembered.
+S94V.264: I don't know why the Marquis murdered his two wives. However, you might well have been killed too, you know.
+S94V.265: I'm sorry to have intruded so terribly. I'll take my leave now.
+
+--- Scene S95V (1 clip) ---
+S95V.266: We decided to talk tomorrow.
+
+--- Scene S95AV (1 clip) ---
+S95AV.267: Yes. We've decided to settle the Marquis's death as a suicide.
+
+--- Scene S96V (6 clips) ---
+S96V.268: Sensei, I will stay by Miss Maiko's side.
+S96V.269: Maiko, your mother doesn't dislike you at all. Listen to me— you are not all alone. Understand?
+S96V.270: I don't want to see anyone!
+S96V.271: Miss Maiko, Mr. Rampo says he really wants to speak with you.
+S96V.272: Maiko...
+S96V.273: That's not true at all.
+
+--- Scene S96AV (4 clips) ---
+S96AV.274: Maiko, your mother doesn't dislike you at all. Listen to me— you are not all alone. Understand? I'll come visit again too. Come now, don't cry anymore.
+S96AV.275: My work here is finished, after all.
+S96AV.276: What is it?
+S96AV.277: Sensei, the car has arrived.
+
+--- Scene SA0V (1 clip) ---
+SA0V.278: Settling the Marquis's death as a suicide is probably for the best. Both for Maiko's sake, and to honor Shizuko's wishes. Yet why did the Marquis murder his two wives and seal them in the wall? That mystery still remains.
+
+--- Scene SA3V (4 clips) ---
+SA3V.279: I'll definitely come again.
+SA3V.280: Well, who knows?
+SA3V.281: Alright, I promise.
+SA3V.282: Heh, alright, I promise.
+
+--- Scene SA7V (1 clip) ---
+SA7V.283: What...? What on earth is this?! If Shizuko has seen this, it turns everything upside down! Then what about Maiko's earring that Shizuko took from beside the poison?
+
+--- Scene SA8V (4 clips) ---
+SA8V.284: It's Miss Maiko's medicine. You must have noticed how often she holds her right ear, Sensei.
+SA8V.285: Sensei? Sensei!
+SA8V.286: An injured ear... She couldn't wear earrings. And Shizuko didn't know that. Which means...
+SA8V.287: Has Shizuko returned yet?
+
+--- Scene SA91V (1 clip) ---
+SA91V.288: I heard Shizuko is back...
+
+--- Scene SA92V (2 clips) ---
+SA92V.289: Yes. By the way, where is Shizuko?
+SA92V.290: I see. Thank you.
+
+--- Scene SB2V (1 clip) ---
+SB2V.291: He was forever chasing his mother's shadow. I felt that ever since the day I married into this house.
+
+--- Scene SB3V (2 clips) ---
+SB3V.292: Then one day, purely by chance, I discovered that hidden room.
+SB3V.293: And there, I found those horrifying films.
+
+--- Scene SB4V (2 clips) ---
+SB4V.294: At first, I thought it was some sick prank. I was wrong. Both of his previous wives vanished just days before their twenty-seventh birthday. When I realized that, I was terrified to my very core.
+SB4V.295: His mother died of illness at that very same age—twenty-seven. Okawara would not allow his wives to live past his mother's age.
+
+--- Scene SB9V (2 clips) ---
+SB9V.296: Yes...
+SB9V.297: Aw, shucks. So Sensei found out everything, Mother Shizuko.
+
+End of script. 584 audio-only clips.
