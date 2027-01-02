@@ -1,4 +1,4 @@
-# Rampo (Sega Saturn): English translation (v1.1)
+# Rampo (Sega Saturn): English translation (v1.2)
 
 English fan translation patch for **Rampo** (Sega, Saturn, 1995, `GS-9011`, 2 discs), a mystery adventure told through filmed scenes, in which you play the writer Edogawa Rampo.
 
@@ -18,6 +18,10 @@ There are no game files here: you need your own copy of the Japanese discs.
 - **Speech without a video:** 579 sound-only clips now have timed subtitles, drawn by a small routine added to the game.
 - **Pictures:** save and load screens, letters, notes, keys, film can labels and the town's shop signs.
 - **Puzzles:** those that needed Japanese are remade in English. The pink note's number code uses 1=A, 2=E, 3=I, 4=O, 5=U, and the symbol chart has its answer written beside it.
+
+## New in v1.2
+- Fixed a freeze near the end of disc 1, during the talk with Osei: the picture stopped while the music kept playing. The same fault could also happen at other points on both discs, when a subtitle ended at the same moment as its voice clip.
+- Only disc 1 has changed. Disc 2 is the same as in v1.1, so if you already have it you only need to patch disc 1 again, from the Japanese disc.
 
 ## New in v1.1
 - Subtitles for the sound-only speech, which v1.0.0 left unsubtitled.
@@ -49,20 +53,22 @@ It checks the files before and after and does not change your originals. The Eng
 **By hand** (one `.bin` per disc; if yours has one per track, join them in order first):
 
 ```sh
-xdelta3 -d -B 700000000 -s "Rampo disc 1 (Japanese).bin" Rampo-EN-v1.1-Disc1.xdelta Rampo_Disc1_EN.bin
-xdelta3 -d -B 700000000 -s "Rampo disc 2 (Japanese).bin" Rampo-EN-v1.1-Disc2.xdelta Rampo_Disc2_EN.bin
+xdelta3 -d -B 700000000 -s "Rampo disc 1 (Japanese).bin" Rampo-EN-v1.2-Disc1.xdelta Rampo_Disc1_EN.bin
+xdelta3 -d -B 700000000 -s "Rampo disc 2 (Japanese).bin" Rampo-EN-v1.2-Disc2.xdelta Rampo_Disc2_EN.bin
 ```
 
 ### Checksums (SHA-256, one `.bin` per disc)
 | Disc | Size | Japanese | English |
 |---|---|---|---|
-| 1 | 514010784 | `7ef358c20dbf9582e767bd534b7e56287852248720193dbff291947a56731689` | `687676fc0fcc3f5712b670253014f6b9d487f37837d41ff1e29e17cc7b1e97d0` |
+| 1 | 514010784 | `7ef358c20dbf9582e767bd534b7e56287852248720193dbff291947a56731689` | `82f96006bd7132592d610b548dd1860600f7f938a760d51825cfcd01cf280e61` |
 | 2 | 650090448 | `565bc8448cf1e396f62dfdbb4348454e0d5606c54d0bcc90a1136a98078f40b6` | `9645e864a56c5081f5c2244293a6f53884b745e3ba372a688035c6625f32edaa` |
 
 ## Debug menu and codes
 None was found in this game, so there are no codes.
 
 ## Testing
-Checked in the MAME Saturn emulator: both discs start, the opening of the game plays with subtitles, and a selection of the new pictures and sound-only clips from both discs was shown inside the game. Every file on both patched discs was compared with what it should be.
+Checked in the MAME Saturn emulator: both discs start, the opening of the game plays with subtitles, a selection of the new pictures and sound-only clips from both discs was shown inside the game, and the end of disc 1 plays through to the save screen. Every file on both patched discs was compared with what it should be.
 
-**Not tested:** a complete game, changing discs during play, a real Saturn, and other emulators.
+The freeze was reproduced and its fix checked in Mednafen, with the scene itself and with all 153 sound-only lines that have the same timing.
+
+**Not tested:** a complete game, changing discs during play, saves made with v1.1, a real Saturn, and other emulators.
